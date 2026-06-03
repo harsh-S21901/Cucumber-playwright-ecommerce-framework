@@ -1,0 +1,28 @@
+{
+  "name": "cucumber-playwright-e2e-framework",
+  "version": "1.0.0",
+  "description": "Cucumber + Playwright E2E automation framework for an ecommerce demo website.",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cross-env PLAYWRIGHT_HEADLESS=false cucumber-js",
+    "test:login": "cucumber-js features/login.feature",
+    "test:cart": "cucumber-js features/cart.feature",
+    "test:checkout": "cucumber-js features/checkout.feature",
+    "test:auth": "cucumber-js features/auth.feature"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "e2e",
+    "automation"
+  ],
+  "author": "Harsh Patel",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "@playwright/test": "^1.59.1",
+    "cross-env": "^7.0.3"
+  }
+}

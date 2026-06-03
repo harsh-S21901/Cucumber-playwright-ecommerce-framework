@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Test output
+reports/
+test-results/
+playwright-report/
+blob-report/
+
+# Playwright cache and auth
+/playwright/.cache/
+/playwright/.auth/
+storageState.json
+
+# Environment files
+.env
