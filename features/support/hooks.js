@@ -25,11 +25,7 @@ After(async function (scenario) {
     await this.attach(screenshot, "image/png");
   }
 
-  if (this.context) {
-    await this.context.close();
-  }
-
-  if (this.browser) {
-    await this.browser.close();
-  }
+  await this.page?.close();
+  await this.context?.close();
+  await this.browser?.close();
 });
